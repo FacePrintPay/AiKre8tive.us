@@ -1,8 +1,13 @@
 # AiKre8tive.us
 
-- manifest.json
-- vercel.json
-- .aios/blueprint.md
-- .aios/manifest.json
-- prompts/aios_core.md
-- scripts/aios_bootstrap.sh
+**Sovereign AIOS Node** • `FacePrintPay/AiKre8tive.us` • License: `Apache-2.0`
+
+## Sovereign AIOS Vertical Integration
+- **Layer:** `LAYER_3_PORTALS_CANVAS` — End-user web portal, interactive canvas & sponsorship UI.
+- **Connected Obsidian WebView:** [Open Obsidian Vault WebView](https://github.io?node=AiKre8tive.us&repo=FacePrintPay/AiKre8tive.us)
+- **Full System Graph (`graph_data.json.gz`):** [Open C25 Graph Viewer](https://github.io?node=AiKre8tive.us&repo=FacePrintPay/AiKre8tive.us)
+- **Chained Entrypoint:** `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
+- **Assets:** `canvas.html` | `sponsorship.html` | `notebooks/AiKre8tive.us_aios.ipynb` | `Dockerfile` | `vercel.json`
+
+## Verified Codebase Stack (18 Files)
+`{"HTML": 5, "SQL": 1, "Shell": 1}`
